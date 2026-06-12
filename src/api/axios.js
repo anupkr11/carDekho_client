@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: '' // empty as we use Vite proxy for /api prefix
+  baseURL: import.meta.env.PROD ? 'https://cardekho-backend-jkgz.onrender.com' : ''
 });
 
 // Request interceptor to attach JWT
